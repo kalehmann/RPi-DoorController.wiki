@@ -6,6 +6,6 @@ There are 3 calls:
 So for example you can use this in python to open the door:  
 
 ```python
-    import urllib2  
-    urllib2.urlopen("http://ip.of.the.rpi:6000/opendoor")  
+import urllib2  
+urllib2.urlopen("http://ip.of.the.rpi:6000/opendoor")  
 ```
